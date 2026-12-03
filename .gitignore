@@ -1,0 +1,25 @@
+# Derlenmiş C çıktıları
+syscall_tracer
+*.o
+*.out
+*.exe
+
+# Python önbellek ve sanal ortam
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Geçici test klasörü (uygulama.py)
+ornek_calisma_alani/
+
+# IDE ve editör dosyaları
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
